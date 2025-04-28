@@ -174,4 +174,4 @@ USaveGame* SConvertToolsEditorWindowMenu::ConvertJsonToSav(const TSharedPtr<FJso
 
 ## ⚠️ 개선해야 할 점
 - `UObject::Serialize` 함수 내부에 인스턴스 클래스를 기록하는 기능 구현 실패
-- SaveGameClass마다 필요한 데이터만 필터링하는 기능 부족
+- `SaveGameClass` 마다 필요한 데이터만 필터링하는 기능 부족
