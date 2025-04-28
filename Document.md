@@ -43,16 +43,16 @@
 USTRUCT()
 struct FObjectRecord
 {
-	GENERATED_BODY()
+    GENERATED_BODY()
 
-	UPROPERTY()
-	UClass* ObjectClass;
+    UPROPERTY()
+    UClass* ObjectClass;
 
-	UPROPERTY()
-	FString ObjectName;
+    UPROPERTY()
+    FString ObjectName;
 
-	UPROPERTY()
-	TArray<uint8> ObjectData;
+    UPROPERTY()
+    TArray<uint8> ObjectData;
 };
 ```
 1. `FObjectRecord` 구조체를 생성하여 `UObject`의 클래스 이름과 멤버 변수 데이터를 기록
